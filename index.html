@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Happy Birthday</title>
+
+```
+<style>
+    body{
+        background: linear-gradient(
+            135deg,
+            #000000,
+            #1a1a1a,
+            #8B0000,
+            #FF0000,
+            #0033cc,
+            #000080
+        );
+        text-align:center;
+        font-family: Arial, sans-serif;
+        color:white;
+        padding:30px;
+    }
+
+    img{
+        width:300px;
+        border-radius:20px;
+        border:6px solid white;
+        box-shadow:0 0 25px rgba(255,255,255,0.8);
+    }
+
+    h1{
+        font-size:50px;
+    }
+
+    p{
+        font-size:24px;
+        max-width:800px;
+        margin:auto;
+    }
+
+    .heart{
+        font-size:50px;
+        animation:beat 1s infinite;
+    }
+
+    @keyframes beat{
+        0%{transform:scale(1);}
+        50%{transform:scale(1.2);}
+        100%{transform:scale(1);}
+    }
+
+    button{
+        background:white;
+        color:#cc0000;
+        border:none;
+        padding:15px 30px;
+        font-size:20px;
+        border-radius:30px;
+        cursor:pointer;
+        margin-top:20px;
+        font-weight:bold;
+    }
+
+    button:hover{
+        transform:scale(1.1);
+        transition:0.3s;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="heart">💖</div>
+
+<h1>🎂 Happy Birthday My Best Friend Forever! 🎂</h1>
+
+<img src="friend.jpeg" alt="My Best Friend">
+
+<br><br>
+
+<p>
+Thank you for being such an amazing friend.
+I am so lucky to have you in my life.
+May your birthday be filled with happiness,
+love, success, and beautiful memories.
+✨🎉🎂💖
+</p>
+
+<br>
+
+<button onclick="showSurprise()">🎁 Click for a Surprise!</button>
+
+<script>
+function showSurprise() {
+    alert("Happy Birthday Shabnam! 🎉 Thank you for being the best friend anyone could ask for! 💖");
+}
+</script>
+
+</body>
+</html>
